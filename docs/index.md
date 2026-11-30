@@ -46,3 +46,6 @@ To keep the archive useful over time, prefer tags from the shared vocabulary bel
 
 `AI` · `AI Agents` · `Agentic Workflows` · `Evaluation` · `Generative AI` · `Large Language Models` · `Prompt Engineering` · `Retrieval-Augmented Generation` · `Tool Use`
 
+### Other
+
+`General`
